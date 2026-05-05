@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nepalese Student Association - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body data-page="home">
+  <!-- NAVBAR -->
+  <navbar>
+    <div class="nav-logo">
+      <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag">
+      <div class="logo-text">
+        <div class="logo-main">NEPAL</div>
+        <div class="logo-sub">Student Association</div>
+      </div>
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="jobs.html"><i class="fas fa-briefcase"></i> Jobs</a></li>
+      <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+      <li><a href="announcements.html"><i class="fas fa-bell"></i> Announcements</a></li>
+      <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <button class="btn-login">Login</button>
+      <button class="btn-register">Register</button>
+    </div>
+
+    <button class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </navbar>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>NEPALESE Student Association</h1>
+    <p>Connecting Students in Korea</p>
+    <div class="hero-buttons">
+      <button class="btn-join-nsa" onclick="window.location.href='register.html'">Join NSA</button>
+      <button class="btn-view-events" onclick="window.location.href='events.html'">View Events</button>
+    </div>
+  </section>
+
+  <!-- DASHBOARD SECTION -->
+  <section class="dashboard-section" id="dashboard">
+    <div class="dashboard-grid">
+      
+      <!-- UPCOMING EVENTS CARD -->
+      <div class="dashboard-card">
+        <h3><i class="fas fa-calendar-alt"></i> Upcoming Events</h3>
+        
+        <div class="event-item">
+          <div class="event-date">
+            <span>APR</span>
+            <span>15</span>
+          </div>
+          <div class="event-details">
+            <h4>Spring Festival 2024</h4>
+            <p><i class="fas fa-clock"></i> 10:00 AM - 5:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> Seoul Park</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">
+            <span>MAY</span>
+            <span>02</span>
+          </div>
+          <div class="event-details">
+            <h4>Cultural Night</h4>
+            <p><i class="fas fa-clock"></i> 6:00 PM - 9:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> University Hall</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">
+            <span>MAY</span>
+            <span>20</span>
+          </div>
+          <div class="event-details">
+            <h4>Networking Meetup</h4>
+            <p><i class="fas fa-clock"></i> 3:00 PM - 6:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> Cafe Seoul</p>
+          </div>
+        </div>
+
+        <a class="view-all-link" data-section="Events" onclick="viewAll('Events')">
+          <i class="fas fa-arrow-right"></i> View All Events
+        </a>
+      </div>
+
+      <!-- LATEST JOBS CARD -->
+      <div class="dashboard-card">
+        <h3><i class="fas fa-briefcase"></i> Latest Jobs</h3>
+        
+        <div class="job-item">
+          <h4>Frontend Developer</h4>
+          <div class="job-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Seoul</span>
+            <span class="status-tag full-time">Full-time</span>
+          </div>
+        </div>
+
+        <div class="job-item">
+          <h4>Content Writer</h4>
+          <div class="job-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Remote</span>
+            <span class="status-tag freelance">Freelance</span>
+          </div>
+        </div>
+
+        <div class="job-item">
+          <h4>English Tutor</h4>
+          <div class="job-meta">
+            <span><i class="fas fa-map-marker-alt"></i> Gangnam</span>
+            <span class="status-tag part-time">Part-time</span>
+          </div>
+        </div>
+
+        <a class="view-all-link" data-section="Jobs" onclick="viewAll('Jobs')">
+          <i class="fas fa-arrow-right"></i> View All Jobs
+        </a>
+      </div>
+
+      <!-- LATEST ANNOUNCEMENTS CARD -->
+      <div class="dashboard-card">
+        <h3><i class="fas fa-bell"></i> Latest Announcements</h3>
+        
+        <div class="announcement-item">
+          <div class="announcement-icon"><i class="fas fa-megaphone"></i></div>
+          <div class="announcement-text">
+            <h4>New Year Celebration</h4>
+            <p>Mark your calendars for our grand New Year celebration event!</p>
+          </div>
+        </div>
+
+        <div class="announcement-item">
+          <div class="announcement-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="announcement-text">
+            <h4>Exam Schedule Released</h4>
+            <p>Final exam dates have been released. Check your email for details.</p>
+          </div>
+        </div>
+
+        <div class="announcement-item">
+          <div class="announcement-icon"><i class="fas fa-droplet"></i></div>
+          <div class="announcement-text">
+            <h4>Blood Donation Drive</h4>
+            <p>Join us for our monthly blood donation drive next week.</p>
+          </div>
+        </div>
+
+        <a class="view-all-link" data-section="Announcements" onclick="viewAll('Announcements')">
+          <i class="fas fa-arrow-right"></i> View All Announcements
+        </a>
+      </div>
+
+      <!-- LOGIN WIDGET CARD -->
+      <div class="dashboard-card login-widget">
+        <h3><i class="fas fa-sign-in-alt"></i> Quick Login</h3>
+        
+        <form class="login-form">
+          <input type="email" placeholder="Email Address" required>
+          <input type="password" placeholder="Password" required>
+          
+          <label class="remember-me">
+            <input type="checkbox" name="remember">
+            Remember me
+          </label>
+          
+          <button type="button" class="btn-login-widget">Login</button>
+          
+          <p style="text-align: center; font-size: 0.85rem; margin-top: 1rem; color: #666;">
+            Don't have an account? <a href="register.html" style="color: var(--primary-red); font-weight: 600;">Sign up</a>
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5rem;">
+      <!-- NSA Section -->
+      <div class="footer-section">
+        <div class="footer-header">
+          <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag-footer">
+          <h4>NSA</h4>
+        </div>
+        <p>
+          The Nepalese Student Association (NSA) is dedicated to supporting Nepalese students in Korea by connecting, empowering, and growing together.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h4><i class="fas fa-link"></i> Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:info@nsa.com">info@nsa.com</a></p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+82-10-1234-5678">+82 10 1234-5678</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Seoul, Republic of Korea</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" title="Facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" title="Instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" title="Twitter" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" title="YouTube" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="mailto:info@nsa.com" title="Email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Nepalese Student Association (NSA). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

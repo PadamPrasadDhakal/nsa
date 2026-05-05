@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobs Board - NSA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body data-page="jobs">
+  <!-- NAVBAR -->
+  <navbar>
+    <div class="nav-logo">
+      <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag">
+      <div class="logo-text">
+        <div class="logo-main">NEPAL</div>
+        <div class="logo-sub">Student Association</div>
+      </div>
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="jobs.html" class="active"><i class="fas fa-briefcase"></i> Jobs</a></li>
+      <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+      <li><a href="announcements.html"><i class="fas fa-bell"></i> Announcements</a></li>
+      <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <button class="btn-login">Login</button>
+      <button class="btn-register">Register</button>
+    </div>
+
+    <button class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </navbar>
+
+  <!-- HERO SECTION -->
+  <section class="jobs-hero">
+    <h1>Jobs Board</h1>
+    <p>Find Your Next Opportunity in Korea</p>
+  </section>
+
+  <!-- MAIN JOBS CONTAINER -->
+  <div class="jobs-container">
+    
+    <!-- LEFT SIDEBAR - FILTERS -->
+    <aside class="filters-sidebar">
+      <div class="filter-section">
+        <input type="text" class="search-bar" placeholder="Search jobs...">
+      </div>
+
+      <div class="filter-section">
+        <h4><i class="fas fa-briefcase"></i> Job Type</h4>
+        <div class="checkbox-group">
+          <label>
+            <input type="checkbox" name="jobType" value="full-time">
+            Full-time
+          </label>
+          <label>
+            <input type="checkbox" name="jobType" value="part-time">
+            Part-time
+          </label>
+          <label>
+            <input type="checkbox" name="jobType" value="freelance">
+            Freelance
+          </label>
+          <label>
+            <input type="checkbox" name="jobType" value="internship">
+            Internship
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-section">
+        <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
+        <select class="filter-select" name="location">
+          <option value="">All Locations</option>
+          <option value="Seoul">Seoul</option>
+          <option value="Busan">Busan</option>
+          <option value="Gangnam">Gangnam</option>
+          <option value="Hongdae">Hongdae</option>
+          <option value="Remote">Remote</option>
+          <option value="Jongno">Jongno</option>
+        </select>
+      </div>
+
+      <div class="filter-section">
+        <h4><i class="fas fa-tag"></i> Category</h4>
+        <select class="filter-select" name="category">
+          <option value="">All Categories</option>
+          <option value="tech">Technology</option>
+          <option value="food">Food & Hospitality</option>
+          <option value="education">Education</option>
+          <option value="business">Business</option>
+        </select>
+      </div>
+
+      <button class="btn-search-jobs">Search Jobs</button>
+    </aside>
+
+    <!-- CENTER COLUMN - JOB LISTINGS -->
+    <section class="job-listings">
+      <!-- Job cards will be rendered here by JavaScript -->
+    </section>
+
+    <!-- RIGHT SIDEBAR - POST A JOB FORM -->
+    <aside class="post-job-sidebar">
+      <h3><i class="fas fa-plus-circle"></i> Post a Job</h3>
+      
+      <form class="post-job-form">
+        <div class="form-group">
+          <label for="jobTitle">Job Title *</label>
+          <input type="text" id="jobTitle" name="jobTitle" placeholder="e.g., Frontend Developer" required>
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company Name *</label>
+          <input type="text" id="company" name="company" placeholder="Your company name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="location">Location *</label>
+          <input type="text" id="location" name="location" placeholder="e.g., Seoul" required>
+        </div>
+
+        <div class="form-group">
+          <label for="jobType">Job Type</label>
+          <select id="jobType" name="jobType">
+            <option value="full-time">Full-time</option>
+            <option value="part-time">Part-time</option>
+            <option value="freelance">Freelance</option>
+            <option value="internship">Internship</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="tech">Technology</option>
+            <option value="food">Food & Hospitality</option>
+            <option value="education">Education</option>
+            <option value="business">Business</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Job Description *</label>
+          <textarea id="description" name="description" placeholder="Describe the job role and requirements..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="contact">Contact Email</label>
+          <input type="email" id="contact" name="contact" placeholder="your@email.com">
+        </div>
+
+        <button type="button" class="btn-post-job">Post Job</button>
+      </form>
+    </aside>
+
+  </div>
+
+  <!-- PAGINATION -->
+  <div style="display: flex; justify-content: center; padding: 2rem 0;">
+    <div class="pagination">
+      <button>← Previous</button>
+      <span class="active">1</span>
+      <button>2</button>
+      <button>3</button>
+      <button>Next →</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <!-- NSA Section -->
+      <div class="footer-section">
+        <div class="footer-header">
+          <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag-footer">
+          <h4>NSA</h4>
+        </div>
+        <p>
+          The Nepalese Student Association (NSA) is dedicated to supporting Nepalese students in Korea by connecting, empowering, and growing together.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h4><i class="fas fa-link"></i> Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:info@nsa.com">info@nsa.com</a></p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+82-10-1234-5678">+82 10 1234-5678</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Seoul, Republic of Korea</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" title="Facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" title="Instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" title="Twitter" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" title="YouTube" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="mailto:info@nsa.com" title="Email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Nepalese Student Association (NSA). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

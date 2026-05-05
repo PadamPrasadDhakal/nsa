@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Announcements - NSA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body data-page="announcements">
+  <!-- NAVBAR -->
+  <navbar>
+    <div class="nav-logo">
+      <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag">
+      <div class="logo-text">
+        <div class="logo-main">NEPAL</div>
+        <div class="logo-sub">Student Association</div>
+      </div>
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="jobs.html"><i class="fas fa-briefcase"></i> Jobs</a></li>
+      <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+      <li><a href="announcements.html" class="active"><i class="fas fa-bell"></i> Announcements</a></li>
+      <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <button class="btn-login">Login</button>
+      <button class="btn-register">Register</button>
+    </div>
+
+    <button class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </navbar>
+
+  <!-- HERO SECTION -->
+  <section class="hero-announcements">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Announcements</h1>
+      <p>Stay informed with the latest updates, notices and important information</p>
+    </div>
+  </section>
+
+  <!-- MAIN ANNOUNCEMENTS CONTAINER -->
+  <div class="announcements-main-container">
+    
+    <!-- LEFT SIDEBAR - FILTERS -->
+    <aside class="announcements-filter-sidebar">
+      <h3><i class="fas fa-filter"></i> Filters</h3>
+
+      <!-- Search Announcements -->
+      <div class="filter-group">
+        <label><i class="fas fa-search"></i> Search</label>
+        <input type="text" id="announcementSearch" class="filter-input" placeholder="Search announcements...">
+      </div>
+
+      <!-- Category Filter -->
+      <div class="filter-group">
+        <label><i class="fas fa-tag"></i> Category</label>
+        <div class="checkbox-group">
+          <label>
+            <input type="checkbox" name="category" value="all" checked>
+            All
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="general">
+            General
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="academic">
+            Academic
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="scholarship">
+            Scholarship
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="event">
+            Event
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="notice">
+            Notice
+          </label>
+          <label>
+            <input type="checkbox" name="category" value="other">
+            Other
+          </label>
+        </div>
+      </div>
+
+      <!-- Posted By Filter -->
+      <div class="filter-group">
+        <label><i class="fas fa-user"></i> Posted By</label>
+        <div class="radio-group">
+          <label>
+            <input type="radio" name="postedBy" value="" checked>
+            All
+          </label>
+          <label>
+            <input type="radio" name="postedBy" value="admin">
+            Admin
+          </label>
+          <label>
+            <input type="radio" name="postedBy" value="user">
+            User
+          </label>
+        </div>
+      </div>
+
+      <!-- Date Filter -->
+      <div class="filter-group">
+        <label><i class="fas fa-calendar"></i> Date</label>
+        <input type="date" id="announcementDate" class="filter-input">
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="btn-apply-filter" onclick="filterAnnouncements()"><i class="fas fa-check"></i> Apply Filters</button>
+        <button class="btn-clear-filter" onclick="clearAnnouncementFilters()"><i class="fas fa-redo"></i> Clear Filters</button>
+      </div>
+    </aside>
+
+    <!-- CENTER - ANNOUNCEMENTS LIST -->
+    <div class="announcements-content">
+      <div class="announcements-list" id="announcementsList">
+        <!-- Announcement cards will be rendered here by JavaScript -->
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination-container">
+        <div class="pagination" id="announcementsPagination">
+          <!-- Pagination buttons will be rendered here -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <!-- NSA Section -->
+      <div class="footer-section">
+        <div class="footer-header">
+          <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag-footer">
+          <h4>NSA</h4>
+        </div>
+        <p>
+          The Nepalese Student Association (NSA) is dedicated to supporting Nepalese students in Korea by connecting, empowering, and growing together.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h4><i class="fas fa-link"></i> Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:info@nsa.com">info@nsa.com</a></p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+82-10-1234-5678">+82 10 1234-5678</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Seoul, Republic of Korea</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" title="Facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" title="Instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" title="Twitter" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" title="YouTube" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="mailto:info@nsa.com" title="Email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Nepalese Student Association (NSA). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - NSA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body data-page="register">
+  <!-- NAVBAR -->
+  <navbar>
+    <div class="nav-logo">
+      <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag">
+      <div class="logo-text">
+        <div class="logo-main">NEPAL</div>
+        <div class="logo-sub">Student Association</div>
+      </div>
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="jobs.html"><i class="fas fa-briefcase"></i> Jobs</a></li>
+      <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+      <li><a href="announcements.html"><i class="fas fa-bell"></i> Announcements</a></li>
+      <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+      <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+      <button class="btn-login">Login</button>
+      <button class="btn-register">Register</button>
+    </div>
+
+    <button class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </navbar>
+
+  <!-- REGISTRATION PAGE CONTAINER -->
+  <div class="register-page">
+    <div class="register-container" style="height: 40%;">
+      
+      <!-- LEFT PANEL - INCENTIVES -->
+      <div class="register-incentives">
+        <div class="incentive-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <h2>Be a Part of NSA</h2>
+        <ul>
+          <li>
+            <i class="fas fa-check-circle"></i>
+            <span>Access exclusive resources and networking opportunities</span>
+          </li>
+          <li>
+            <i class="fas fa-calendar-check"></i>
+            <span>Join cultural events and celebrations</span>
+          </li>
+          <li>
+            <i class="fas fa-briefcase"></i>
+            <span>Connect with job opportunities tailored for you</span>
+          </li>
+          <li>
+            <i class="fas fa-handshake"></i>
+            <span>Build lasting friendships with fellow Nepali students</span>
+          </li>
+          <li>
+            <i class="fas fa-book"></i>
+            <span>Access academic support and mentoring programs</span>
+          </li>
+          <li>
+            <i class="fas fa-globe"></i>
+            <span>Stay connected with Nepali culture and traditions</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- RIGHT PANEL - REGISTRATION FORM -->
+      <div class="register-form" style="">
+        <h2 style="color: var(--primary-red); margin-bottom: 1.5rem;">Create Account</h2>
+        
+        <div class="form-grid">
+          
+          <!-- Full Name -->
+          <div class="form-group form-group-full">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            <div class="error-message"></div>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group form-group-full">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            <div class="error-message"></div>
+          </div>
+
+          <!-- Password -->
+          <div class="form-group password-toggle">
+            <label for="password">Password *</label>
+            <input type="password" id="password" name="password" placeholder="At least 6 characters" required>
+            <button type="button" class="toggle-eye">
+              <i class="fas fa-eye"></i>
+            </button>
+            <div class="error-message"></div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="form-group password-toggle">
+            <label for="confirmPassword">Confirm Password *</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" required>
+            <button type="button" class="toggle-eye">
+              <i class="fas fa-eye"></i>
+            </button>
+            <div class="error-message"></div>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+82 10 XXXX XXXX" required>
+            <div class="error-message"></div>
+          </div>
+
+          <!-- Nationality -->
+          <div class="form-group">
+            <label for="nationality">Nationality</label>
+            <select id="nationality" name="nationality">
+              <option value="">Select Nationality</option>
+              <option value="nepal">Nepal</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- University -->
+          <div class="form-group">
+            <label for="university">University *</label>
+            <input type="text" id="university" name="university" placeholder="Your university name" required>
+          </div>
+
+          <!-- Course/Major -->
+          <div class="form-group">
+            <label for="course">Course/Major *</label>
+            <input type="text" id="course" name="course" placeholder="Your field of study" required>
+          </div>
+
+          <!-- Year of Study -->
+          <div class="form-group">
+            <label for="yearOfStudy">Year of Study</label>
+            <select id="yearOfStudy" name="yearOfStudy">
+              <option value="">Select Year</option>
+              <option value="1st">1st Year</option>
+              <option value="2nd">2nd Year</option>
+              <option value="3rd">3rd Year</option>
+              <option value="4th">4th Year</option>
+              <option value="graduate">Graduate</option>
+            </select>
+          </div>
+
+        </div>
+
+        <!-- Terms & Conditions -->
+        <label class="terms-checkbox">
+          <input type="checkbox" name="terms" required>
+          <span>I agree to the <a href="#" style="color: var(--primary-red);">Terms & Conditions</a> *</span>
+        </label>
+
+        <!-- Create Account Button -->
+        <button type="button" class="btn-create-account" disabled>Create Account</button>
+
+        <!-- Login Link -->
+        <div class="login-link">
+          Already have an account? <a href="index.html">Login here</a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <!-- NSA Section -->
+      <div class="footer-section">
+        <div class="footer-header">
+          <img src="nepalflag.png" alt="Nepal Flag" class="nepal-flag-footer">
+          <h4>NSA</h4>
+        </div>
+        <p>
+          The Nepalese Student Association (NSA) is dedicated to supporting Nepalese students in Korea by connecting, empowering, and growing together.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section">
+        <h4><i class="fas fa-link"></i> Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="announcements.html">Announcements</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:info@nsa.com">info@nsa.com</a></p>
+        <p><i class="fas fa-phone"></i> <a href="tel:+82-10-1234-5678">+82 10 1234-5678</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Seoul, Republic of Korea</p>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-section">
+        <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank" title="Facebook" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" title="Instagram" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" title="Twitter" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" title="YouTube" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="mailto:info@nsa.com" title="Email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Nepalese Student Association (NSA). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
